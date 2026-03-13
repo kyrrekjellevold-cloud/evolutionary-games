@@ -1,0 +1,8 @@
+.claude/
+pdfs/
+*.xlsx
+*.json
+*.py
+!cell_evolution_app.py
+!ipd_app.py
+__pycache__/
